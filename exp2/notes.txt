@@ -1,0 +1,4 @@
+both student models from experiment 1 will be trained on training data with lr of 1e-4
+with adam optimizer. the best model for version1 reached 87% and the best model for version2
+reached 90%. These will be the thresholds for the models respectively on whether to keep them 
+or not. Also just to remind myself, the teacher achieved 92%

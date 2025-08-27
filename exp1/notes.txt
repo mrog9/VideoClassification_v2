@@ -1,0 +1,25 @@
+teacher model was about 92% accurate on testing set. I'm using the teacher
+model to teach the student model which is a simplified version of teacher
+relative to architecture. i also used some of the weights of teacher and inserted
+them for some of the student's layers. through six epochs, the student achieved 
+about 86% on testing set with lr of 1e-4. Using 5e-5 for the sixth epoch,
+the accuracy has increased to 87%. I'm going to lower the lr to 1e-5, for the sixth epoch
+and maybe more a certain number of epochs afterwards.
+
+-------------------------------------------------------------
+
+for version2, i am using an architecture with less layers. it should have less
+parameters but i am not sure. im going to train it until i believe its loss has
+converged. i am starting with a lr of 1e-4. it started out with a random initialization
+of weights and did not use any weights from teacher
+
+-------------------------------------------------------------
+
+version2 has reached 82% accuracy through four epochs. i am going to lower the lr to 5e-5
+to see if i can get more accuracy
+
+-------------------------------------------------------------
+
+version2 reached 90% accuracy through eight epochs. version1 reached 87% through eight epochs.
+version3 will be deleted and version1 and version2 will be used in experiment2.
+They will both be finetuned on the actual training set instead of being taught by teacher.
